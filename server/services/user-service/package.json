@@ -1,0 +1,8 @@
+{
+  "name": "user-service",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

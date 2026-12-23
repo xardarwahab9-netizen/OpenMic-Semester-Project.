@@ -1,0 +1,22 @@
+{
+  "name": "openmic-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test:api": "node smoke.mjs",
+    "setup": "node setup.js",
+    "test:routing": "node --test gateway.test.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5",
+    "jsonwebtoken": "^9.0.2",
+    "dotenv": "^16.4.7"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}

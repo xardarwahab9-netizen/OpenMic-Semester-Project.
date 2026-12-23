@@ -1,0 +1,3 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {route} from './api-gateway/routing.js';
+const cases={'/api/auth/signup':'auth','/api/auth/login':'auth','/api/auth/logout':'auth','/api/auth/password':'auth','/api/me':'user','/api/events':'event','/api/events/123':'event','/api/my-slots':'booking','/api/events/123/slots':'booking','/api/events/123/reservation':'booking','/api/events/123/waitlist':'booking','/api/events/123/checkin':'booking','/api/notifications':'notification','/api/me/settings':'user','/api/admin/users':'user','/api/admin/audit':'user','/api/events/123/performers':'booking','/api/unknown':null};
+for(const [path,expected] of Object.entries(cases))test(path,()=>assert.equal(route(path),expected));
